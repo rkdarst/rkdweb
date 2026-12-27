@@ -14,7 +14,7 @@ blog_baseurl = "https://rkd.zgib.net/"
 blog_feed_fulltext = True
 blog_feed_archives = True
 blog_feed_length = 50
-#post_auto_excerpt = 1000 # number of paragraphs in excerpt, overrideable.
+post_auto_excerpt = 3 # number of paragraphs in excerpt, overrideable.
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
