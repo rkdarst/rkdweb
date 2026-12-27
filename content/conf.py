@@ -47,6 +47,12 @@ html_theme = 'alabaster'
 html_css_files = ["alabaster_overrides.css"]
 html_sidebars = {
     #'**': ['globaltoc.html'],
+    'blog/**': [
+        'ablog/postcard.html',
+        'ablog/categories.html',
+        'ablog/tagcloud.html',
+        'ablog/recentposts.html',
+        ],
     '**': [
         'ablog/postcard.html',
         'globaltoc.html',
