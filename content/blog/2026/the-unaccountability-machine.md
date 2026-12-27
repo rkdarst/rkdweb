@@ -3,6 +3,7 @@ blogpost: true
 date: 2026-09-13
 author: Richard Darst
 category: book-review
+tags: work
 ---
 
 # Book review: The Unaccountability Machine

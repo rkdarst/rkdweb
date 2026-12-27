@@ -2,7 +2,8 @@
 blogpost: true
 date: 2026-05-09
 author: Richard Darst
-category: work
+category: essay
+tags: opinion
 ----
 
 # The platform compliance pitfall

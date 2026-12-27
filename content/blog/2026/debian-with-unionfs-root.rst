@@ -1,7 +1,8 @@
 :blogpost: true
 :date: 2026-07-13
 :author: Richard Darst
-:category: linux
+:category: project
+:tags: linux
 
 
 Debian with unionfs root

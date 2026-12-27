@@ -2,7 +2,9 @@
 blogpost: true
 date: 2026-05-16
 author: Richard Darst
-category: work, rse
+category: essay
+tags: rse, scicomp
+tags: opinion
 ----
 
 # A vision of Nordic Scientific Computing

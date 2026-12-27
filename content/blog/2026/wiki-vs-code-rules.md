@@ -2,7 +2,8 @@
 blogpost: true
 date: 2026-07-20
 author: Richard Darst
-category: opinion
+category: essay
+tags: opinion
 ---
 
 # "Code" vs "wiki" (vs "book") rules for project contributions

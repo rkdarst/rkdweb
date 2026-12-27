@@ -2,7 +2,8 @@
 blogpost: true
 date: 2026-09-28
 author: Richard Darst
-category:
+category: essay
+tags: scicomp, opinion
 ---
 
 # My preferred machine generated ("AI") contribution policy

@@ -1,7 +1,8 @@
 :blogpost: true
 :date: 2026-04-26
 :author: Richard Darst
-:category: book-review, work
+:category: book-review
+:tags: work
 
 
 Book review: First, break all the rules

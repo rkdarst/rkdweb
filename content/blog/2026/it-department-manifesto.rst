@@ -1,7 +1,8 @@
 :blogpost: true
 :date: 2026-03-10
 :author: Richard Darst
-:category: work
+:category: essay
+:tags: work
 
 
 Manifesto on university IT departments

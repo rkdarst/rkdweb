@@ -2,7 +2,8 @@
 blogpost: true
 date: 2026-06-29
 author: Richard Darst
-category: opinion
+category: essay
+tags: opinion
 ---
 
 # Zulipchat guide: managing too much information

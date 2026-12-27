@@ -1,7 +1,8 @@
 :blogpost: true
 :date: 2026-04-12
 :author: Richard Darst
-:category: linux
+:category: project
+:tags: linux
 
 
 Notes on Debian with a read-only root

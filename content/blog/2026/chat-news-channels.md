@@ -2,7 +2,7 @@
 blogpost: true
 date: 2026-07-31
 author: Richard Darst
-category: opinion
+category: essay
 ---
 
 # News channels in chat

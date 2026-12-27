@@ -2,7 +2,8 @@
 blogpost: true
 date: 2026-05-11
 author: Richard Darst
-category: work
+category: essay
+tags: work, scicomp, rse, opinion
 ----
 
 # Hopes for new IT compliance
