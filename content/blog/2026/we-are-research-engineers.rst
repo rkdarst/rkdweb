@@ -9,7 +9,8 @@ We are research engineers
 
 I, and I think many people (for example you if I've linked this post to
 you), are in an under-appreciated position in universities: Research
-Engineers.
+Engineers. *(This post is mainly written for Aalto University staff
+but it may apply to others)*
 
 What do I mean by "research engineer"?  I think the best way to explain
 things is to go directly to my view of the academic research community:
