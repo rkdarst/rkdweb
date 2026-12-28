@@ -53,7 +53,7 @@ html_sidebars = {
         'ablog/tagcloud.html',
         'ablog/recentposts.html',
         ],
-    '**': [
+    '*': [
         'ablog/postcard.html',
         'globaltoc.html',
         'ablog/recentposts.html',
