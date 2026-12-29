@@ -2,7 +2,7 @@
 blogpost: true
 date: 2026-12-23
 author: Richard Darst
-category: work
+category: informational
 ---
 
 # Hybrid meeting audio/visual setup
