@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://rkd.zgib.net/</id>
+  <title>Blog - Posts tagged scicomp</title>
+  <updated>2026-12-31T21:51:30.381772+00:00</updated>
+  <link href="https://rkd.zgib.net/"/>
+  <link href="https://rkd.zgib.net/blog/tag/scicomp/atom.xml" rel="self"/>
+  <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/my-preferred-ai-policy/</id>
+    <title>My preferred machine generated (“AI”) contribution policy</title>
+    <updated>2026-09-28T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="my-preferred-machine-generated-ai-contribution-policy"&gt;
+
+&lt;p&gt;It’s all the rage to either ban anything touching content generators
+(“AI”) or go all in on it.  Neither are quite satisfying to me, and
+seem to miss the point.  Below is an attempt at the general policy I
+would prefer, if someone were contributing to one of my projects.&lt;/p&gt;
+&lt;p&gt;Once something is machine generated, it is hard for a human to get
+understanding (and control) of it again (it just becomes too verbose
+and not flowing with a human’s thoughts).  Thus, accepting a single
+large machine-generated contribution can affect all future work on
+that project.  This is one of the many reasons to reject such
+contributions.&lt;/p&gt;
+&lt;p&gt;The way I see it,&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;When something is machine-generated, it’s hard for a human to
+understand and modify it.  Thus, machine-generated content shouldn’t
+be submitted to human-made projects by outsiders (the project owner
+decides to make that transition).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;If a project is machine-generated, then I don’t need you to run the
+generation machine for me.  I can do it myself, and I can control
+and review it better that way.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;The below is not to say that I think machine-generated content should
+necessarily be accepted at all or even is good.  There are plenty of
+other reasons to reject it.  Still, many reasons miss the point, so
+here is my point.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Still, a content generator machine can be useful, but where to draw
+the line?  I currently (2026) would say the following for my projects:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;div&gt;&lt;p&gt;Generating content should not replace human thought.  A good way to
+judge this is the amount of content out compared to the amount of
+content in.  If something would take you N time units to make
+without “AI”, and using whatever “AI” you want takes about N time
+units to make it with, I’ll consider this essentially a human
+contribution.&lt;/p&gt;
+&lt;p&gt;Machine-generating a contribution to save a lot of human thought can
+sometimes be useful, but submitting it for review by another human
+isn’t (they should review the generation process instead).  Thus,
+generated (or partly generated) contributions should be declared so
+that they can be given an appropriate type of review.  I will have a
+low rejection threshold since you didn’t spend much time on it and
+if you can do it in [few time units], I can do it in [few time
+units] too and can probably get the results I want faster by
+adjusting the input prompt myself, rather than reviewing it and
+making suggestions back to you.&lt;/p&gt;
+&lt;p&gt;Yes, this does make an asymmetry: I can use more of the content
+generator on my projects than you can.  Likewise, I won’t use when I
+send stuff to you.  That’s how it works.  Unfortunately, this does
+make a bit of a “rich get richer” system and affects how fast others
+can develop their skills, and that needs a solution.&lt;/p&gt;
+&lt;/div&gt;&lt;/blockquote&gt;
+&lt;p&gt;You can stop reading here.  If you want some specific examples:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Good: Using translation or assistive technologies, even spelling or
+grammar checkers, for your own stuff you contribute to me is fine:
+it helps you do human work more efficiently, or do a trivial
+processing task faster.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;If it significantly changes your words, it’s much less so.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: running the same as above on my content and contributing
+the changes.  I can do that myself just as easily.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Good: using a content generator to figure out what to do or how to
+do something, then doing most of the work yourself (or starting with
+a very early prototype).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Questionable: Using a content generator to paraphrase, rewrite, or
+change style is a borderline case. It outputs about as much as went
+in, but for what purpose? I would want to know what you think; don’t
+undersell yourself. I would also do this myself if needed.  If I
+wanted it in my style from a content generator, I would run the
+generator myself to get my style.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Uncertain: using a content generator to come up with some initial
+concept then expanding it out. For example, I might use it to come
+up with an idea for a roleplaying scenario, and then expand it out
+myself. I am bad at coming up with scenarios, but I think it is the
+expansion and refinement that is hard. I might be OK with the final
+product (machine idea + human development) contributed, but it’s
+heavily dependent on the situation.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: Using a content generator to write anything significant is a
+“no”. Most of this was in the content generator and gives me no
+value. Just refine your bullet points and let me ask the content
+generator if I need an expansion. Even if you fix it up, I can’t
+tell what you did vs. what has no value. Maybe instead use that to
+fix up your original prompt and just send me that?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Use a generator to write a cover letter for a job? Not going to
+want to read it.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Use a content generator to write a report? I’m just going to skim
+it and not give much attention.  Just tell me the prompt.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Use a content generator to curate a section of background info,
+and delimiting it saying “This background was machine generated
+based on my curation and revision and think it’s useful?”  Not
+sure if it’s fully good, but at least I can live with it and won’t
+hold it against you if it’s clear.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: using a content generator to fix some code or add a
+feature. Describe the feature and I can prompt and review myself
+(yes, might want to try the prompt yourself to make sure it works).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: you use a content generator to make some decision for
+yourself. This may be fine for you, but don’t pass it off to someone
+else as “your” decision.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/my-preferred-ai-policy/"/>
+    <summary>It’s all the rage to either ban anything touching content generators
+(“AI”) or go all in on it.  Neither are quite satisfying to me, and
+seem to miss the point.  Below is an attempt at the general policy I
+would prefer, if someone were contributing to one of my projects.Once something is machine generated, it is hard for a human to get
+understanding (and control) of it again (it just becomes too verbose
+and not flowing with a human’s thoughts).  Thus, accepting a single
+large machine-generated contribution can affect all future work on
+that project.  This is one of the many reasons to reject such
+contributions.The way I see it,</summary>
+    <category term="opinion" label="opinion"/>
+    <category term="scicomp" label="scicomp"/>
+    <published>2026-09-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/hopes-for-new-it-compliance/</id>
+    <title>Hopes for new IT compliance</title>
+    <updated>2026-05-11T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="hopes-for-new-it-compliance"&gt;
+
+&lt;p&gt;I recently saw that due to “organizational change”, our small-scale
+development IT compliance process is changing.  As usual for these
+matters at my organization, security by obscurity is the rule (even
+when it’s not security related), so I won’t go into the details.  But
+I do have thoughts, and writing lets me give suggestions.&lt;/p&gt;
+&lt;p&gt;Not all details are known yet, so this shouldn’t be seen on commentary
+of any decisions, but hope of what can come next in the best possible
+case.&lt;/p&gt;
+&lt;section id="what-is-compliance"&gt;
+&lt;h2&gt;What is compliance?&lt;/h2&gt;
+&lt;p&gt;Let’s not be overly-complicated here.  I don’t aim to go in-depth
+here, but there are various laws that you have to comply with when you
+do IT systems (let’s focus on personal data management here: privacy
+notices, legal use of the data, etc).  An organization needs to ensure
+that anything its employees make is legal, so they set up some process
+for that.&lt;/p&gt;
+&lt;p&gt;Ideally, the process is as minimal and simple as possible.  In some
+cases… it becomes much longer and harder than the original laws that
+were to be satisfied.  There become many more friction points and
+bottlenecks, which isn’t that great for agility, and in fact can
+paralyze the whole organization.  Clever organizations would make sure
+that the “compliance process” adjusts to the need of each thing that
+needs to be complied with.&lt;/p&gt;
+&lt;p&gt;It’s my general thought that ours doesn’t do this.  I don’t want to go
+into why: if you know, you know.  If you don’t know, maybe the
+following won’t be that interesting to you.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="what-happened"&gt;
+&lt;h2&gt;What happened&lt;/h2&gt;
+&lt;p&gt;Roughly, there seems like there will be less central review of
+compliance forms and people/units need to take more responsibility
+themselves.  This is likely only the case for small-scale development
+(as in research and services which do not have an impact on other
+services).  I don’t know for sure, but I presume large scale
+procurement and development is staying the same.&lt;/p&gt;
+&lt;p&gt;This will be unfortunate if there are still very specifically defined
+requirements how to be compliant (stricter than the law says) - the
+narrow definitions for a diverse organization are the very origin of
+the problems we have had.  But there is potential.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="what-i-hope-happens"&gt;
+&lt;h2&gt;What I hope happens&lt;/h2&gt;
+&lt;p&gt;Some of this can happen because of the upstream changes.  Some could
+have happened anyway, but hopefully we have a good excuse to work
+together to implement them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Delegation to units and adjustment to their local needs.&lt;/strong&gt;  There are
+very different needs from a unit which is mostly procuring outside
+services and one which is mostly developing research methods only on
+local infrastructure (before these were treated identically).  Unit
+heads will now hopefully be able to adjust processes to suit the
+actual needs, tempo, and risks of their work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Better separation of goals and procedures.&lt;/strong&gt;  Our legal teams will
+hopefully be able to specify what the necessary requirements to meet
+legislative requirements, rather than hide the requirements behind
+some process which is not transparent to anyone.  This will help us to
+satisfy the actual needs and be able to communicate about with each
+other better about how to do that.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Better interactions with legal services.&lt;/strong&gt;  Instead of interactions with
+legal services being focused on filling some forms (and much friction
+caused by the difference between procedures and reality), legal
+services will be available for more interesting questions.  I envision
+a future where we can proactively approach legal services with
+questions such as “Our goal is X, but we are uncertain how it
+interacts with the law, can you help us think through this?”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More local knowledge.&lt;/strong&gt;  Instead of all compliance knowledge being
+centralized in a few people, units will have to skill up.  This way be
+seen as a bad thing, but it’s better than not having skills and also
+not being able to do anything because it takes too long to get
+answers.  For basic things, the difficulties are not too much (and I
+would point out that for research purposes, all things are already
+documented and, in practice, delegated to the end researchers).  Legal
+staff will have time to help with advanced cases, and local staff will
+be better prepared to work with them.  Instead of a hub and spoke
+model where the only interaction is with a central team, we can talk
+with and learn from each other.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More sharing.&lt;/strong&gt;  I hope that, with more local responsibility, we will
+have more local sharing of our documents and practices.  Right now, it
+is too centralized, and there is very little sharing, so everyone is
+trying to figure out things themselves.  (It’s almost treated like a
+quiz, instead of collective challenge.)  This sharing requires some
+work from us, but will lead to great improvements in the long term.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More time where it is needed.&lt;/strong&gt;  For projects with interesting legal
+questions, such as third-party data transfers, I hope our legal
+services will have more time.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Better possibilities for security reviews.&lt;/strong&gt;  Right now, compliance is
+often called security, but actually security is a small aspect, one
+which can not be reached without going through many other steps which
+are not always relevant.  I hope that our security teams can produce
+better checklists (usable by our local teams independently) to be
+considered during development processes and will be there for real
+security advice for more projects than they were previously.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Standard operating procedures.&lt;/strong&gt;  As of now, standard operating
+procedures have not been allowed - everything needs separate review.
+With this delegation, there is much more possibility for streamlining
+the normal cases and focusing on the complex ones.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Don’t replicate research compliance.&lt;/strong&gt;  There is a whole other
+well-working process for managing personal data in research.  In the
+past, this has been disconnected from the one for IT systems (so
+researchers have to figure out how to do both), even though it has the
+same goal and most of the same steps.  I hope that research projects
+can use only that process.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More compliance.&lt;/strong&gt;  This may seem ironic, but as units determine their
+local procedures and checklists, they will be more inclined to use
+them.  Lower cost means higher uptake.  Less projects will fall
+through the cracks.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More data sovereignty.&lt;/strong&gt;  Since we can do small-scale development
+faster, we will be less reliant on purchased services from large US
+tech companies.  We can adjust progresses to make this possible.&lt;/p&gt;
+&lt;p&gt;I don’t know if these will happen or not, but I hope we can work
+towards them.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/hopes-for-new-it-compliance/"/>
+    <summary>I recently saw that due to “organizational change”, our small-scale
+development IT compliance process is changing.  As usual for these
+matters at my organization, security by obscurity is the rule (even
+when it’s not security related), so I won’t go into the details.  But
+I do have thoughts, and writing lets me give suggestions.Not all details are known yet, so this shouldn’t be seen on commentary
+of any decisions, but hope of what can come next in the best possible
+case.Let’s not be overly-complicated here.  I don’t aim to go in-depth
+here, but there are various laws that you have to comply with when you
+do IT systems (let’s focus on personal data management here: privacy
+notices, legal use of the data, etc).  An organization needs to ensure
+that anything its employees make is legal, so they set up some process
+for that.</summary>
+    <category term="opinion" label="opinion"/>
+    <category term="rse" label="rse"/>
+    <category term="scicomp" label="scicomp"/>
+    <category term="work" label="work"/>
+    <published>2026-05-11T00:00:00+00:00</published>
+  </entry>
+</feed>

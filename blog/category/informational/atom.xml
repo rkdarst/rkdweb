@@ -1,0 +1,314 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://rkd.zgib.net/</id>
+  <title>Blog - Posts in informational</title>
+  <updated>2026-12-31T21:51:30.234370+00:00</updated>
+  <link href="https://rkd.zgib.net/"/>
+  <link href="https://rkd.zgib.net/blog/category/informational/atom.xml" rel="self"/>
+  <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/hybrid-meeting-av-setup/</id>
+    <title>Hybrid meeting audio/visual setup</title>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="hybrid-meeting-audio-visual-setup"&gt;
+
+&lt;p&gt;This page lists my best practices for setting up hybrid meetings
+&lt;span class="inote" role="button" aria-expanded="false" aria-label="Inline note: note - click to expand" onclick="this.classList.toggle('expanded'); this.setAttribute('aria-expanded', this.classList.contains('expanded'));"&gt;[note&lt;span class="inote-content"&gt;: a “hybrid meeting” has both in-person and online participants&lt;/span&gt;]&lt;/span&gt;.  I wrote this as a reference, but also to send to
+people when I ask “can you handle A/V for this meeting”, so they will
+know what I want them to do.  My broad goal is that I won’t have to
+manage A/V myself if I am organizing the event or presenting, but this
+is probably useful to others, too. If I have sent you this link, I
+wrote it for you.&lt;/p&gt;
+&lt;p&gt;Even though we would prefer either fully in-person or fully online
+meetings, there are still cases where hybrid is needed, so these
+practices aren’t obsolete.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;High-quality hybrid meetings are not that hard, but they do take
+work and someone to care about them.&lt;/strong&gt;  This page is not for making
+professional events but “good enough” events we can do every day for
+our own team.  These are not “perfect” recommendations for people with
+a lot of resources.  By the same token, not everything here is needed
+for every event.  Ask.&lt;/p&gt;
+&lt;section id="why-hybrid-meetings"&gt;
+&lt;h2&gt;Why hybrid meetings?&lt;/h2&gt;
+&lt;p&gt;Even if we prefer events to be fully in-person for the best
+discussion, I still think that hybrid is important since not everyone
+can always make it in person.  As a team gets bigger, there is always
+someone who happens to be sick, someone who has to care for children,
+or something else that may come up keeping people away.  Having a
+remote option gives people choices and reduces their work stress.  I
+think most of our bigger whole-team meetings should always have a
+remote participation option prepared for these cases, even if we hope
+that no one has to use them. &lt;span class="inote" role="button" aria-expanded="false" aria-label="Inline note: note - click to expand" onclick="this.classList.toggle('expanded'); this.setAttribute('aria-expanded', this.classList.contains('expanded'));"&gt;[note&lt;span class="inote-content"&gt;: historically, the hybrid preparations have &lt;em&gt;always&lt;/em&gt; helped at least one person.&lt;/span&gt;]&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;An online option also (importantly) reduces the pressure people have
+to be “always present” for work.  If someone needs to, they can reduce
+their work to a minimum (passively listen) without having to drag
+themselves to in-person events - without having to make a personal
+life vs work trade-off.  &lt;span class="inote" role="button" aria-expanded="false" aria-label="Inline note: note - click to expand" onclick="this.classList.toggle('expanded'); this.setAttribute('aria-expanded', this.classList.contains('expanded'));"&gt;[note&lt;span class="inote-content"&gt;: I know the canonical answer is “people shouldn’t have to work if they are can’t”, but realistically not everyone wants an all-or-nothing trade-off.&lt;/span&gt;]&lt;/span&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="the-big-picture"&gt;
+&lt;h2&gt;The big picture&lt;/h2&gt;
+&lt;p&gt;There should be one standalone laptop (not an attendee laptop) that is
+connected to the projector and microphone/speakers of the room.  Every
+person in the room shares the screen via that Zoom (from their own
+device), not by plugging into the HDMI cable themselves.  This makes
+it equal and allows quick transitions between people (no one has to
+figure out their own display settings) &lt;span class="inote" role="button" aria-expanded="false" aria-label="Inline note: note - click to expand" onclick="this.classList.toggle('expanded'); this.setAttribute('aria-expanded', this.classList.contains('expanded'));"&gt;[note&lt;span class="inote-content"&gt;: and no “let me share this quickly… oh sorry I’m not on Zoom, this is short anyway so I won’t bother sharing it with the online people just this one time…”&lt;/span&gt;]&lt;/span&gt;.&lt;/p&gt;
+&lt;p&gt;Within one room, only one computer should have active speakers and
+microphone to prevent audio feedback.  Others in the room join with
+their mic/speakers off and use the room’s speakers/mic.  Then A/V (for
+the most part) doesn’t need to be adjusted during the session.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="separate-person-handles-a-v"&gt;
+&lt;h2&gt;Separate person handles A/V&lt;/h2&gt;
+&lt;p&gt;A separate person (not a primary facilitator or speaker) should be
+responsible for the things on this page.  Otherwise it is too much
+cognitive load.  (If I sent this link to you, I want you to be that
+person, so I can focus on my other stuff.  Practice the setup and/or
+arrive early!)&lt;/p&gt;
+&lt;p&gt;If you don’t know how to do it all, that’s OK.  You can figure out
+what you can and ask for help when you get there (despite what the
+above paragraph says).&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="audio"&gt;
+&lt;h2&gt;Audio&lt;/h2&gt;
+&lt;p&gt;Audio is by far the most important part and needs to be excellent.
+Excellent audio compensates for everything else, and bad audio means
+that nothing else matters.&lt;/p&gt;
+&lt;p&gt;And one note: the &lt;em&gt;same&lt;/em&gt; computer needs run the speakers and
+microphone (and no others in the room) to avoid audio feedback.  This
+means your audio has to be good enough for everyone.&lt;/p&gt;
+&lt;p&gt;A Jabra tabletop conference speaker (or similar room-based microphone)
+works pretty well.  Place this in the center of the table (or room)
+and sets Zoom to use it for both the microphone and speaker
+:inote:&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;though&lt;/span&gt; &lt;span class="pre"&gt;at&lt;/span&gt; &lt;span class="pre"&gt;the&lt;/span&gt; &lt;span class="pre"&gt;front&lt;/span&gt; &lt;span class="pre"&gt;of&lt;/span&gt; &lt;span class="pre"&gt;the&lt;/span&gt; &lt;span class="pre"&gt;room&lt;/span&gt; &lt;span class="pre"&gt;can&lt;/span&gt; &lt;span class="pre"&gt;work&lt;/span&gt; &lt;span class="pre"&gt;too,&lt;/span&gt; &lt;span class="pre"&gt;if&lt;/span&gt; &lt;span class="pre"&gt;it's&lt;/span&gt; &lt;span class="pre"&gt;mainly&lt;/span&gt; &lt;span class="pre"&gt;people&lt;/span&gt; &lt;span class="pre"&gt;presenting&lt;/span&gt; &lt;span class="pre"&gt;from&lt;/span&gt; &lt;span class="pre"&gt;the&lt;/span&gt; &lt;span class="pre"&gt;front&lt;/span&gt;&lt;/code&gt;.  Bring USB extension cables so that
+you can put it in an optimal position.&lt;/p&gt;
+&lt;p&gt;Alternatively, if it is a lecture and the room includes handheld or
+lavalier microphones, you can use them.  You’ll attach them to the
+presenter laptop by a USB cable.  The main issue is that the in-person
+crowd usually doesn’t want to wait to get the mic before speaking, so
+for discussion-based meetings, the whole-room microphones are better
+(even if slightly lower audio quality).&lt;/p&gt;
+&lt;p&gt;At the start of the meeting, you should tap on the microphone to
+ensure the right one is in use (avoid “I set up the Jabra but it was
+accidentally using the laptop microphone”).&lt;/p&gt;
+&lt;p&gt;All the above should be done well in advance of the actual start of
+the meeting - at least 10 min early.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="audio-monitor-person"&gt;
+&lt;h2&gt;Audio monitor person&lt;/h2&gt;
+&lt;p&gt;Someone in the meeting should join the Zoom with their own laptop
+(separate from the room computer, otherwise you can’t monitor the real
+audio) and use their own headphones to listen to the audio.  They
+should then call out to the room people if the quality is bad and
+things need to be adjusted (maybe they can fix it themselves, if they
+are the A/V person).  Ideally they would do this throughout the
+meeting, but at least it should be checked at the beginning and during
+each transition between speakers.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="presentation-screen-sharing"&gt;
+&lt;h2&gt;Presentation (screen sharing)&lt;/h2&gt;
+&lt;p&gt;As said above, the presentation on the projector is shared via the
+Zoom meeting.  Each presenter separately joins Zoom and shares screen,
+and it just appears on the main screen with no need to mess with
+cables or display settings.  If multiple people present, you may need
+to select the right screen, or simply ask the previous person to stop
+screensharing.&lt;/p&gt;
+&lt;p&gt;On the main screen, you should adjust the Zoom window to be full
+screen and in a good layout so that the shared screen is as big as
+possible and it has the right balance between the screenshare and
+gallery view (Zoom has various options, so find the best one).&lt;/p&gt;
+&lt;p&gt;The &lt;strong&gt;Zoom gallery&lt;/strong&gt; will appear when no one is screensharing, showing
+online participants.  See below.&lt;/p&gt;
+&lt;p&gt;If you have multiple screens available, you can have the Zoom gallery
+on one and screenshare on the other; or screenshare and Notes doc (see below), etc.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="video-room-camera"&gt;
+&lt;h2&gt;Video: room camera&lt;/h2&gt;
+&lt;p&gt;While it is less important, having a camera in the room is good.  It
+can point at either the speaker at the front or the people in the
+room.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Room camera:&lt;/strong&gt; front of the room pointing at the audience.  You can
+get any small webcam and make it work.  Position it somewhere to
+capture as many people as possible, which often requires arranging
+furniture (both placing the camera farther away and arranging the
+desks into a V-shape).  Bringing a small (or large) tripod can make
+this easier, but you can also arrange furniture (such as chairs) to
+position the camera in a good place.  Bring a long-enough USB
+extension cable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Speaker camera:&lt;/strong&gt; again, can be a webcam like above, but a speaker’s
+laptop can join Zoom and turn the camera on and leave it pointed at
+them.&lt;/p&gt;
+&lt;p&gt;For cameras, there may be a camera already in the room (check how it
+works and if it points in a direction you need - it will connect to
+the laptop by USB), but it’s often good to bring a backup webcam (and
+rkdarst has some tiny tripods).  rkdarst has a Logitech Meetup
+camera/mic/speaker, which is much larger than a Jabra speaker but has
+the widest field of view of any camera.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="notes-document-and-or-chat"&gt;
+&lt;h2&gt;Notes document and/or chat&lt;/h2&gt;
+&lt;p&gt;For simple interaction, make the chat window visible on the room
+projector.  This provides a side channel for remote people (and also
+local people) to comment at any time, and gives remote people
+one nice advantage (and lets us see things like “we can’t hear”
+immediately).  It may take some trickery to provide a good layout.&lt;/p&gt;
+&lt;p&gt;Depending on what the meeting is, there may be a full “notes document”
+&lt;span class="inote" role="button" aria-expanded="false" aria-label="Inline note: note - click to expand" onclick="this.classList.toggle('expanded'); this.setAttribute('aria-expanded', this.classList.contains('expanded'));"&gt;[note&lt;span class="inote-content"&gt;: a shared document or audience interaction system so that everyone can give thoughts without interrupting the speaker&lt;/span&gt;]&lt;/span&gt;.  This
+allows full text-based notes and interaction with everyone, including
+those in the room.  (Perhaps the facilitator will screenshare the
+notes document, so you don’t need to share it.  Talk and make a plan.)&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="zoom-gallery-and-other-two-screen-setups"&gt;
+&lt;h2&gt;Zoom gallery and other two-screen setups&lt;/h2&gt;
+&lt;p&gt;If you have two screens within the room, you have more options.  One
+screen is usually for whatever the presenter is sharing.  The other
+can be the Notes doc and/or Zoom chat and/or Zoom gallery (note you
+can cleverly combine multiple of them on the second screen).&lt;/p&gt;
+&lt;p&gt;Zoom has a dual-monitor mode, where it makes two windows: one for
+screenshare and one for the participant gallery.  To enable this, go
+to the Zoom settings and turn on “dual-monitor mode”.  Note you need
+two monitors attached to make both windows appear.&lt;/p&gt;
+&lt;p&gt;You can instruct remote participants to leave their camera off unless
+they want to speak: if they appear, then we know they are interested
+in talking.  You can set the Zoom option “hide non-video participants”
+to make this clearer (right click on a person in the gallery).&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="session-timer-and-speaker-preparation"&gt;
+&lt;h2&gt;Session timer and speaker preparation&lt;/h2&gt;
+&lt;p&gt;While this is advanced, I have made
+&lt;a class="reference external" href="https://github.com/rkdarst/session-timer/"&gt;https://github.com/rkdarst/session-timer/&lt;/a&gt; (ask rkdarst for the
+hidden hosted version) to help time sessions.  If you are serving as
+the full A/V person for a conference, you can program in the sessions
+and get a nice countdown timer for all the speakers that plays
+automatically.  In this case, have a second laptop with the countdown view positioned where the speakers can see it.&lt;/p&gt;
+&lt;p&gt;If it is a big conference with many speakers rotating through, before
+each session you should round up all the upcoming speakers, make sure
+they know they are up next, test their presentation, make sure they
+sit in the front row, know their times, etc.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="packing-list"&gt;
+&lt;h2&gt;Packing list&lt;/h2&gt;
+&lt;p&gt;I always come crazy prepared, since room equipment could always be
+non-functional (and often our stuff is of better quality).  Use your
+judgment.&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Standalone laptop (battery pre-charged) (unless you have personally
+verified the room’s computer setup)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Verify that Zoom is up to date and working.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Laptop charger&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Jabra conference speaker (always one as backup, even if the room is
+supposed to have audio set up)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;USB extension cable&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Or a wireless microphone set&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;If no camera in the room: webcam (or Logitech Meetup, ask rkdarst).
+The Logitech Meetup is large but the camera has the widest field of
+view.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;USB extension cable (another one)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Mini-tripod or tripod&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;USB hub if needed&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Or USB-A / USB-C adapters&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="day-of-checklist"&gt;
+&lt;h2&gt;Day-of checklist&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Set up projector computer, connect to projector, join Zoom&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Set participant name to “room” or “meeting” or some such.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Set up audio, some combination of of:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Jabra conference speaker&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Room speaker/microphone&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Test audio with another computer, including microphone tapping test.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Set up room camera&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Go back and arrange the projector windows optimally&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Take a seat by the A/V computer and monitor the audio during the
+event.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="gallery"&gt;
+&lt;h2&gt;Gallery&lt;/h2&gt;
+&lt;p&gt;Below are some past setups with commentary.&lt;/p&gt;
+&lt;figure class="align-default" id="id1"&gt;
+&lt;img alt="meeting room with two screens at front" src="https://rkd.zgib.net/_images/hybrid-meeting-cr.jpg" /&gt;
+&lt;figcaption&gt;
+&lt;p&gt;&lt;span class="caption-text"&gt;In this CodeRefinery meeting, we had a projector with Zoom (seen here
+is the pinned gallery view with “hide non-video participants”, but if
+someone else turned on their video, they would appear here - we would
+know they wanted to talk).  If someone screenshared, it would appear
+in place of this gallery.  On the side is the “notes document”, where
+everyone can see additions even from remote participants.  Depending
+on the needs, the front two screens could also be screenshare and the
+gallery.  :::&lt;/span&gt;&lt;/p&gt;
+&lt;div class="legend"&gt;
+&lt;figure class="align-default" id="id2"&gt;
+&lt;img alt="meeting room front" src="https://rkd.zgib.net/_images/hybrid-meeting-cr2-front.jpg" /&gt;
+&lt;figcaption&gt;
+&lt;p&gt;&lt;span class="caption-text"&gt;In this CodeRefinery meeting, you see a camera on top of the flipboard
+(long USB cable), the A/V computer in the front of the room (which is
+&lt;em&gt;different&lt;/em&gt; from the facilitator computer on the front desk) connected
+to the camera, projector, and conference speaker (in the next
+picture).  I’m sorry for the bad image quality.  All screenshares are
+via Zoom.&lt;/span&gt;&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure class="align-default" id="id3"&gt;
+&lt;img alt="meeting room with speaker on chair in the middle" src="https://rkd.zgib.net/_images/hybrid-meeting-cr2-room.jpg" /&gt;
+&lt;figcaption&gt;
+&lt;p&gt;&lt;span class="caption-text"&gt;Part two of the above picture.  In the center of the room, on a chair,
+is the conference speaker (+ microphone).  As long as the speaker is
+somewhat in the middle of the room, it can usually pick up most people
+if they talk loud enough, and this system usually seems superior to
+anything else we have tried.&lt;/span&gt;&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/section&gt;
+&lt;section id="don-t-worry"&gt;
+&lt;h2&gt;Don’t worry&lt;/h2&gt;
+&lt;p&gt;It sounds like a lot, but don’t worry.  Just trying to take care of
+things will be a huge help, and you’ll get better at it over time.
+You can always ask for help.&lt;/p&gt;
+&lt;p&gt;Please send improvements to this post and I will make updates.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/hybrid-meeting-av-setup/"/>
+    <summary>This page lists my best practices for setting up hybrid meetings
+a “hybrid meeting” has both in-person and online participants.  I wrote this as a reference, but also to send to
+people when I ask “can you handle A/V for this meeting”, so they will
+know what I want them to do.  My broad goal is that I won’t have to
+manage A/V myself if I am organizing the event or presenting, but this
+is probably useful to others, too. If I have sent you this link, I
+wrote it for you.Even though we would prefer either fully in-person or fully online
+meetings, there are still cases where hybrid is needed, so these
+practices aren’t obsolete.High-quality hybrid meetings are not that hard, but they do take
+work and someone to care about them.  This page is not for making
+professional events but “good enough” events we can do every day for
+our own team.  These are not “perfect” recommendations for people with
+a lot of resources.  By the same token, not everything here is needed
+for every event.  Ask.</summary>
+    <published>2026-12-23T00:00:00+00:00</published>
+  </entry>
+</feed>

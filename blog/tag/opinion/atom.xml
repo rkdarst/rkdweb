@@ -1,0 +1,936 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://rkd.zgib.net/</id>
+  <title>Blog - Posts tagged opinion</title>
+  <updated>2026-12-31T21:51:30.337228+00:00</updated>
+  <link href="https://rkd.zgib.net/"/>
+  <link href="https://rkd.zgib.net/blog/tag/opinion/atom.xml" rel="self"/>
+  <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/my-preferred-ai-policy/</id>
+    <title>My preferred machine generated (“AI”) contribution policy</title>
+    <updated>2026-09-28T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="my-preferred-machine-generated-ai-contribution-policy"&gt;
+
+&lt;p&gt;It’s all the rage to either ban anything touching content generators
+(“AI”) or go all in on it.  Neither are quite satisfying to me, and
+seem to miss the point.  Below is an attempt at the general policy I
+would prefer, if someone were contributing to one of my projects.&lt;/p&gt;
+&lt;p&gt;Once something is machine generated, it is hard for a human to get
+understanding (and control) of it again (it just becomes too verbose
+and not flowing with a human’s thoughts).  Thus, accepting a single
+large machine-generated contribution can affect all future work on
+that project.  This is one of the many reasons to reject such
+contributions.&lt;/p&gt;
+&lt;p&gt;The way I see it,&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;When something is machine-generated, it’s hard for a human to
+understand and modify it.  Thus, machine-generated content shouldn’t
+be submitted to human-made projects by outsiders (the project owner
+decides to make that transition).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;If a project is machine-generated, then I don’t need you to run the
+generation machine for me.  I can do it myself, and I can control
+and review it better that way.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;The below is not to say that I think machine-generated content should
+necessarily be accepted at all or even is good.  There are plenty of
+other reasons to reject it.  Still, many reasons miss the point, so
+here is my point.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Still, a content generator machine can be useful, but where to draw
+the line?  I currently (2026) would say the following for my projects:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;div&gt;&lt;p&gt;Generating content should not replace human thought.  A good way to
+judge this is the amount of content out compared to the amount of
+content in.  If something would take you N time units to make
+without “AI”, and using whatever “AI” you want takes about N time
+units to make it with, I’ll consider this essentially a human
+contribution.&lt;/p&gt;
+&lt;p&gt;Machine-generating a contribution to save a lot of human thought can
+sometimes be useful, but submitting it for review by another human
+isn’t (they should review the generation process instead).  Thus,
+generated (or partly generated) contributions should be declared so
+that they can be given an appropriate type of review.  I will have a
+low rejection threshold since you didn’t spend much time on it and
+if you can do it in [few time units], I can do it in [few time
+units] too and can probably get the results I want faster by
+adjusting the input prompt myself, rather than reviewing it and
+making suggestions back to you.&lt;/p&gt;
+&lt;p&gt;Yes, this does make an asymmetry: I can use more of the content
+generator on my projects than you can.  Likewise, I won’t use when I
+send stuff to you.  That’s how it works.  Unfortunately, this does
+make a bit of a “rich get richer” system and affects how fast others
+can develop their skills, and that needs a solution.&lt;/p&gt;
+&lt;/div&gt;&lt;/blockquote&gt;
+&lt;p&gt;You can stop reading here.  If you want some specific examples:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Good: Using translation or assistive technologies, even spelling or
+grammar checkers, for your own stuff you contribute to me is fine:
+it helps you do human work more efficiently, or do a trivial
+processing task faster.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;If it significantly changes your words, it’s much less so.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: running the same as above on my content and contributing
+the changes.  I can do that myself just as easily.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Good: using a content generator to figure out what to do or how to
+do something, then doing most of the work yourself (or starting with
+a very early prototype).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Questionable: Using a content generator to paraphrase, rewrite, or
+change style is a borderline case. It outputs about as much as went
+in, but for what purpose? I would want to know what you think; don’t
+undersell yourself. I would also do this myself if needed.  If I
+wanted it in my style from a content generator, I would run the
+generator myself to get my style.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Uncertain: using a content generator to come up with some initial
+concept then expanding it out. For example, I might use it to come
+up with an idea for a roleplaying scenario, and then expand it out
+myself. I am bad at coming up with scenarios, but I think it is the
+expansion and refinement that is hard. I might be OK with the final
+product (machine idea + human development) contributed, but it’s
+heavily dependent on the situation.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: Using a content generator to write anything significant is a
+“no”. Most of this was in the content generator and gives me no
+value. Just refine your bullet points and let me ask the content
+generator if I need an expansion. Even if you fix it up, I can’t
+tell what you did vs. what has no value. Maybe instead use that to
+fix up your original prompt and just send me that?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Use a generator to write a cover letter for a job? Not going to
+want to read it.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Use a content generator to write a report? I’m just going to skim
+it and not give much attention.  Just tell me the prompt.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Use a content generator to curate a section of background info,
+and delimiting it saying “This background was machine generated
+based on my curation and revision and think it’s useful?”  Not
+sure if it’s fully good, but at least I can live with it and won’t
+hold it against you if it’s clear.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: using a content generator to fix some code or add a
+feature. Describe the feature and I can prompt and review myself
+(yes, might want to try the prompt yourself to make sure it works).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Bad: you use a content generator to make some decision for
+yourself. This may be fine for you, but don’t pass it off to someone
+else as “your” decision.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/my-preferred-ai-policy/"/>
+    <summary>It’s all the rage to either ban anything touching content generators
+(“AI”) or go all in on it.  Neither are quite satisfying to me, and
+seem to miss the point.  Below is an attempt at the general policy I
+would prefer, if someone were contributing to one of my projects.Once something is machine generated, it is hard for a human to get
+understanding (and control) of it again (it just becomes too verbose
+and not flowing with a human’s thoughts).  Thus, accepting a single
+large machine-generated contribution can affect all future work on
+that project.  This is one of the many reasons to reject such
+contributions.The way I see it,</summary>
+    <category term="opinion" label="opinion"/>
+    <category term="scicomp" label="scicomp"/>
+    <published>2026-09-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/wiki-vs-code-rules/</id>
+    <title>“Code” vs “wiki” (vs “book”) rules for project contributions</title>
+    <updated>2026-07-20T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="code-vs-wiki-vs-book-rules-for-project-contributions"&gt;
+
+&lt;p&gt;I have sometimes said the phrases “wiki rules”. or “cade rules” about
+contributing to a project.  What does this mean?  Roughly, “code
+rules” is being careful and making sure everything is correct before
+finalizing a contribution.  Wiki rules is just doing something and
+letting it get improved later.  Both ways have their place, and I
+think sometimes we can get so obsessed with being “right” that we
+forget to get stuff done.  I’ll discuss below.&lt;/p&gt;
+&lt;section id="code-rules"&gt;
+&lt;h2&gt;Code rules&lt;/h2&gt;
+&lt;p&gt;This comes from contributing to code projects, where there are often
+standards for a review before merging anything, exhaustive tests to
+make sure that everything new is correct, and there should be no
+possibility of regression.  The basic philosophy is that an error
+anywhere can break things everywhere, so try to prevent errors from
+making it into the project.&lt;/p&gt;
+&lt;p&gt;For stable, mature projects , this makes sense.  It can extend to
+non-code things, too, when the expectation is “do nothing wrong”: say,
+you are organizing a big event and you need to have a consistent
+message to attendees for everything you publish.&lt;/p&gt;
+&lt;p&gt;Code rules requires enough time to review and fix things up.  It could
+be done without contribution guidelines, but then you spend more time
+reviewing and it can have a demotivation problem, if the review is
+perceived as too harsh.  With extensive contribution guidelines, the
+barrier to contribution becomes higher.&lt;/p&gt;
+&lt;p&gt;Examples of this include:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;The general idea that one should make a pull request, get it
+reviewed, and if it’s OK, then merge it.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;CodeRefinery would sometimes pedantically teach that all code should
+be reviewed, even if you are the main person of a project - since it
+improves quality and teaches others what is going on.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Look at most mature project’s contribution guidelines and they are
+usually somewhat specific and include reviews.  At a big scale, this
+is needed.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://numpy.org/doc/stable/dev/index.html"&gt;Numpy contribution
+guidelines&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Extensive &lt;a class="reference external" href="https://book.the-turing-way.org/community-handbook/community-handbook/"&gt;contribution guidelines for the book “The Turing
+Way”&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="wiki-rules"&gt;
+&lt;h2&gt;Wiki rules&lt;/h2&gt;
+&lt;p&gt;On the other hand, wikis usually operate on the idea of “press ahead”,
+make your change directly, and if so anything isn’t perfect, it will
+be iteratively improved later.  If people disagree, there are ways to
+resolve conflicts later on.  There are few, if any, checks before
+committing to the history.  This doesn’t mean there aren’t standards
+and expectations, but there is tolerance if new contributors don’t do
+it just right in their contributions.&lt;/p&gt;
+&lt;p&gt;For a new, rapidly changing project with few contributors, this can
+make sense.  If there are few contributors who communicate a lot, it is
+easy.  If there are many contributors, there need to be good standards
+(as there is some hope of convergence) and enough contributors to
+converge to those standards.  Wiki rules requires a strong mental
+model that everyone shares.&lt;/p&gt;
+&lt;p&gt;Disadvantages include the time needed to fix things up (or even notice
+the wrong thing…).  It can also be demotivating if someone goes and
+makes a big change, and it gets iterated to significantly change it.
+(Sound similar to code rules, right?)&lt;/p&gt;
+&lt;p&gt;Examples of this include:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://en.wikipedia.org/wiki/Wikipedia:Be_bold"&gt;Wikipedia’s “Be Bold” guide page&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[According to my memory,] The OpenStreetMap wiki (contributor
+instructions) used to have a page “Press Ahead” with a message to
+just add things to the best of your ability and it will be improved
+later.  I can’t currently find the page, I presume because there’s
+enough maturity that stability is more important now.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="new-one-book-rules"&gt;
+&lt;h2&gt;New one: book rules&lt;/h2&gt;
+&lt;p&gt;Added 2026-09-14: There is one more possibility, “book rules”, where
+there is an author who is taking overall editorial control, and there
+are usually not direct changes by others.  There may be suggestions,
+by others, but usually one person listens to all the suggestions,
+decides the direction, and chooses the final wording.  Any review may
+end up essentially re-writing it to get the exact phrasing the main
+author wants.&lt;/p&gt;
+&lt;p&gt;In this, contributions are of the form of ideas and suggestions
+without exact wording being provided.&lt;/p&gt;
+&lt;p&gt;Examples of this might include:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Opinion pieces such as &lt;a class="reference external" href="https://rkdarst.github.io/thoughts-on-academic-supervising/"&gt;my notes for academic
+supervisors&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="summary"&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;I guess it all comes down to “don’t let the perfect become the enemy
+of the good”.  When there are few people and you communicate often,
+you can iterate and improve.  If you get large and stable (or people
+depend on complete correctness), then maybe it’s time to switch to
+code rules.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I think the difference is not exactly “are there strict contribution
+guidelines?”.  The difference is if someone should contribute
+something possibly wrong and let it be fixed later, or strict
+pre-review.&lt;/strong&gt;  Every project needs to find their balance of amount of
+contribution guidelines, amount of prior review, amount of other
+contribution, and wiki/code rules.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="examples"&gt;
+&lt;h2&gt;Examples&lt;/h2&gt;
+&lt;p&gt;A project could have an in-person meeting to make a plan, then switch
+to wiki rules to implement the plan, then a round of review and
+discussion followed by more iteration.  After it has stabilized,
+moves towards code rules.&lt;/p&gt;
+&lt;p&gt;Early in planning a conference, we use wiki rules to combine all our
+ideas onto the website (before anyone even sees the site) and refine
+them, aggressively narrowing down.  To avoid wasted work, it’s
+“first-draft” or “notes” level work at the beginning if we aren’t sure
+about it.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/wiki-vs-code-rules/"/>
+    <summary>I have sometimes said the phrases “wiki rules”. or “cade rules” about
+contributing to a project.  What does this mean?  Roughly, “code
+rules” is being careful and making sure everything is correct before
+finalizing a contribution.  Wiki rules is just doing something and
+letting it get improved later.  Both ways have their place, and I
+think sometimes we can get so obsessed with being “right” that we
+forget to get stuff done.  I’ll discuss below.This comes from contributing to code projects, where there are often
+standards for a review before merging anything, exhaustive tests to
+make sure that everything new is correct, and there should be no
+possibility of regression.  The basic philosophy is that an error
+anywhere can break things everywhere, so try to prevent errors from
+making it into the project.For stable, mature projects , this makes sense.  It can extend to
+non-code things, too, when the expectation is “do nothing wrong”: say,
+you are organizing a big event and you need to have a consistent
+message to attendees for everything you publish.</summary>
+    <category term="opinion" label="opinion"/>
+    <published>2026-07-20T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/zulip-guide/</id>
+    <title>Zulipchat guide: managing too much information</title>
+    <updated>2026-06-29T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="zulipchat-guide-managing-too-much-information"&gt;
+
+&lt;p&gt;Zulip is a chat platform (open-source and self-hostable).  I think it
+is very good, but often confusing to newcomers.  This post explains
+how I see it and how I think others can manage all the information.
+This isn’t meant to be a Zulip basics guide.&lt;/p&gt;
+&lt;p&gt;I can’t recommend Zulipchat enough if you want a proper online
+community.  I’m not paid to say this.&lt;/p&gt;
+&lt;section id="the-fundamental-contradiction-of-chats"&gt;
+&lt;h2&gt;The fundamental contradiction of chats&lt;/h2&gt;
+&lt;p&gt;I think it’s important to start with why I believe people have a
+problem with Zulipchat.  It’s because it works.  People use it to
+talk, and it leads to thriving chat communities.  This leads to too
+much information.  It doesn’t lead to a large number of one-to-one or
+group direct messages, but functioning communities.&lt;/p&gt;
+&lt;p&gt;On the other hand, it has good tools to filter things and let you
+focus on what you want.  It takes some getting used to, but it’s
+possible.&lt;/p&gt;
+&lt;p&gt;So, don’t be afraid.  You are joining a community which has decided to
+be a community, and that community is probably here to help you with
+that.  The cost is that you need to manage your time, so read on.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="zulip-basics"&gt;
+&lt;h2&gt;Zulip basics&lt;/h2&gt;
+&lt;p&gt;The main concepts are:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Channels&lt;/strong&gt; (formerly known as “streams”) are the basic organization,
+like in other chat systems.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Topics&lt;/strong&gt; are like email subjects of threads within a channel, which
+have no similar concept in other chat systems.  This is what lets
+someone get a summary of what is going on and manage the flow.  You
+can mention &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;#64;topic&lt;/span&gt;&lt;/code&gt; to get just those active in a topic.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Messages&lt;/strong&gt; are as expected, but all messages have both a channel and
+topic.  (These days you can actually send a message without a topic
+and it appears as “&lt;em&gt;general chat&lt;/em&gt;”, but I would recommend avoiding
+this as possible.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Your view can be narrowed to certain channels, topics, or other
+search terms.  There are a wide variety of places to click to do
+this (from almost any view).  Click around and see how it works - it
+will save you lots of time.  If you click on a channel/topic name, it
+narrows to that channel/topic around that message.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;If you click on actual messages, it opens reply boxes in that topic.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This has two major implications.  First, you have to think a little
+bit before you start to type.  This slows you down by a few seconds,
+but it’s not so hard and worth it to think “what am I talking about
+here?  Is there an existing thread to join?”  But don’t worry too
+much, a quick search is enough.&lt;/p&gt;
+&lt;p&gt;Second, once you have things sorted, you can much more easily filter
+and find what’s important to you.  You can see more of past
+conversations.  If you see a new interesting message, you can click on
+it and see all the past history.  You can get notified for specific
+conversations and hide others.  You can search all topics by using the
+“Filter left sidebar” (this filters channels and direct messages) and
+push enter (this switches to filter by &lt;em&gt;topic&lt;/em&gt; in every channel).&lt;/p&gt;
+&lt;p&gt;As a newcomer, you won’t know what all has happened before, so thus
+may start duplicate topics.  That’s OK!  In all the organizations I am
+part of, there are some people who act as “curators” and organize
+topics, combining or splitting them.  They may combine, split, or
+move yours.  This isn’t bad.  Just chat and let others deal with that.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="notification-levels"&gt;
+&lt;h2&gt;Notification levels&lt;/h2&gt;
+&lt;p&gt;There are three levels of following/notifications:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Following&lt;/strong&gt; where you get notifications (sound/pop-up/email/etc.)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Default&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Muted&lt;/strong&gt; where you don’t even see the messages by default, but if you
+get &amp;#64;-mentioned then you do.  You can then click on the message and see
+the whole topic.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In your personal settings, there are a variety of settings to make
+yourself auto-follow anything you interact with (send messages to) or
+get mentioned in.&lt;/p&gt;
+&lt;p&gt;Also, &lt;em&gt;every one of these can operate per-channel or per-topic&lt;/em&gt;.  Thus,
+you have lots of flexibility.  (Of course this leads to the paradox of
+choice, where more options decrease happiness).&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="zulip-conventions"&gt;
+&lt;h2&gt;Zulip conventions&lt;/h2&gt;
+&lt;p&gt;My organizations tend to:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Not &amp;#64;-mention people as much as in other places (it can be done when
+you need to, but if you know someone actually follows the chat, they
+can usually find the relevant topics).  People set the auto-follow
+depending on their needs.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Not quote-replying that often, unless it’s not very recent in the
+topic or you want to emphasize it.  People can always click the
+topic and see history, no matter when they see it.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Have fewer channels and rely more on setting topics.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Rely less on private messages.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Do make a search for any past topics and re-post to them if it’s
+relevant.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Do rearrange messages after they are sent, as topics diverge and
+converge.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Make new topics frequently, but also split/join topics often when
+they drift.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;“Curators” who have been around a while often move/organize topics
+that other people start, with a low threshold (this doesn’t mean
+something went wrong, and it may connect you to older info).  But
+anyone is welcome to do this.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="strategy-if-you-follow-selectively"&gt;
+&lt;h2&gt;Strategy: if you follow selectively&lt;/h2&gt;
+&lt;p&gt;If you are like most people and can’t follow everything, that’s OK.
+When you check chat:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Check your “&lt;strong&gt;Inbox&lt;/strong&gt;” view.  This shows everything new and unread (and
+you can limit it to where you have been mentioned/where you are
+following).&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Alternatively, check the “&lt;strong&gt;Recent topics&lt;/strong&gt;” view.  This will show
+you every topic that has been active, sorted by most recent.  You
+can read the topics and see if there’s anything interesting.  When
+you click on a topic, you can scroll back to all the old history,
+not just the unread messages.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;em&gt;If you want&lt;/em&gt;, you can scroll the “Combined feed” that shows
+everything if you want.  This has all the messages mixed together,
+which will be hard to follow, but you might see something that
+catches your eye.  Click the topic name and you will narrow to that
+topic and see the whole thing.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Then, and I can’t emphasize this enough, mark everything as read.
+It’s in the past, you won’t catch up.  If something is still
+relevant, it will re-appear in the recent topics and you can still see
+all the history.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A variant of this is to go click on each channel separately on the
+sidebar, which makes its recent topics appear.  You can then either
+browse the channel in chronological order or click on the relevant
+topics to narrow to them.&lt;/p&gt;
+&lt;p&gt;You can select “Inbox” or “Recent topics” as your default view.&lt;/p&gt;
+&lt;p&gt;Even if you try to follow everything, when you come back from a
+vacation or similar, do this and “mark all as read”.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="strategy-if-you-follow-everything"&gt;
+&lt;h2&gt;Strategy: if you follow everything&lt;/h2&gt;
+&lt;p&gt;Some people want to try to follow everything.  In this case, set
+&lt;strong&gt;combined feed&lt;/strong&gt; as your default home view (Personal settings &amp;gt;
+Preferences) and you will see every message in chronological order
+(with all the topics interleaved).  This lets you quickly follow new
+things, but can easily become overwhelming.  When you see something
+that is interesting, you click on its topic and see the history of
+that topic.&lt;/p&gt;
+&lt;p&gt;You might want to disable the auto-follow settings (in your personal
+settings).  Since you follow everything on your own time, you don’t
+need to&lt;/p&gt;
+&lt;p&gt;In reality, I often combine these strategies.  I’m one of the topic
+curators, so I tend to follow everything.  Still, if I’m away from a
+few days it’s too much, so I click through each channel separately to
+catch up by-topic before going back to the combined feed.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="strategies-to-follow-what-s-important-to-you"&gt;
+&lt;h2&gt;Strategies to follow what’s important to you&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;For your most important channels, you can pin the to the top.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;“Follow” certain topics so that you get notified.  I do this for
+topics such as “lunch” (“where are we eating today?”)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;If you don’t look often, change your personal settings to
+automatically follow any topic you get &amp;#64;-mentioned in or interact
+in.  Un-follow them if/when your input is no longer needed.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Set up alert words (personal settings) which tag certain words as
+&amp;#64;-mentions.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="strategies-to-ignore-what-is-not-important-to-you"&gt;
+&lt;h2&gt;Strategies to ignore what is not important to you&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;You can be in a channel but have it muted, so you don’t see it by
+default, but you can be mentioned within in (and you can see it when
+you click on it).  If there’s a private channel, this is probably a
+better strategy than not being in it (since you can’t as easily
+re-join).  This also means it’s easy to occasionally click on it to
+see what’s going on, while not taking up mental space on a daily
+basis.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Mute specific high-volume topics that are not relevant to you.  I do
+this for some high-volume automated alerts.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Change the “followed messages count” to only include followed
+topics, DMs, and mentions” - so that indicator isn’t always taking
+your mental focus.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="emoji-reactions"&gt;
+&lt;h2&gt;Emoji reactions&lt;/h2&gt;
+&lt;p&gt;The organizations I am in often use Emoji reactions.  This works like
+other places, but there are some conventions I try to use (note these
+are something I think, not an official policy or anything):&lt;/p&gt;
+&lt;p&gt;For expressing agreement/disagreement:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;🔼 (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:upvote:&lt;/span&gt;&lt;/code&gt;): Reacting to a concrete suggestion, it means “in no
+uncertain terms I approve of you taking that action”.  I use this,
+and the following four, since “no one is answering, what should I
+do?” is a big problem with decisions via chat.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;⏫ (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:double_up:&lt;/span&gt;&lt;/code&gt;): I agree with you and am willing to do work to
+help make it possible.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;↕️ (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:up_down:&lt;/span&gt;&lt;/code&gt;): I’m neutral&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;🔽 (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:downvote:&lt;/span&gt;&lt;/code&gt;): I don’t support this action&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;⏬ (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:double_down:&lt;/span&gt;&lt;/code&gt;): I don’t support this action and am willing to
+do work for some other sort of solution.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;👍 (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:+1:&lt;/span&gt;&lt;/code&gt;): General “I agree with the sentiment” message, but
+perhaps less specific than the upvote arrows.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;✔️ (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:check_mark:&lt;/span&gt;&lt;/code&gt;) and similar: I have done whatever was in this
+message.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;🧾 (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:receipt:&lt;/span&gt;&lt;/code&gt;): I’ve read the message and acknowledge receipt but
+no other comment yet.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;🛠️ (&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;:working_on_it:&lt;/span&gt;&lt;/code&gt;): I’m working on this now.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Anything else means some general sentiment, usually positive, but no
+specific meaning to me.  You can figure out some sentiments by what
+it is and/or how (in)frequently it’s used.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For the voting things, it’s something I once read was used in some
+other open source project, but I can’t find any trace of it.  The
+system was based on a {-2, -1, 0, +1, +2} to be able to express not
+just “good idea” but “who has time/willingness to do something”.  A
+human needs to do the final interpretation of the results.  Maybe I
+should write about this elsewhere.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="summary"&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;When you use Zulip chat, you get a ton of information, but you have
+ways to filter it if you need.  I think this also gives good
+possibilities for passively following along, which is also helps with
+onboarding and learning things.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="see-also"&gt;
+&lt;h2&gt;See also&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://zulip.com/help/getting-started-with-zulip"&gt;Zulip official docs, getting started guide&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://doi.org/10.5281/zenodo.18624144"&gt;Zulip quick start guide&lt;/a&gt;
+by people I know.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://blog.zulip.com/2025/01/27/year-in-review-2024/"&gt;Zulip 2024 in
+review&lt;/a&gt; that
+gives some underused features.e&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/zulip-guide/"/>
+    <summary>Zulip is a chat platform (open-source and self-hostable).  I think it
+is very good, but often confusing to newcomers.  This post explains
+how I see it and how I think others can manage all the information.
+This isn’t meant to be a Zulip basics guide.I can’t recommend Zulipchat enough if you want a proper online
+community.  I’m not paid to say this.I think it’s important to start with why I believe people have a
+problem with Zulipchat.  It’s because it works.  People use it to
+talk, and it leads to thriving chat communities.  This leads to too
+much information.  It doesn’t lead to a large number of one-to-one or
+group direct messages, but functioning communities.</summary>
+    <category term="opinion" label="opinion"/>
+    <published>2026-06-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/vision-of-nordic-scientific-computing/</id>
+    <title>A vision of Nordic Scientific Computing</title>
+    <updated>2026-05-16T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="a-vision-of-nordic-scientific-computing"&gt;
+
+&lt;p&gt;I was asked what is my vision for Nordic collaboration in scientific
+computing support.  This is something I have been thinking about for
+years, so I thought I would write it so that everyone can see.  In
+short, there are close collaborations, but we need some down-to-earth
+events to bring it together at the hands-on user-support level.&lt;/p&gt;
+&lt;section id="what-are-we-aiming-for"&gt;
+&lt;h2&gt;What are we aiming for?&lt;/h2&gt;
+&lt;p&gt;Research is important for society, and thus computing and research is
+important.  Often times, academics get all the attention, but us
+backend people (who I broadly call “research engineers”) are quite
+important too.  Research infrastructure support is important for
+research, but often doesn’t get that much attention.  It is valuable
+skill that needs practice, and isn’t taught in “school”.  User support
+is equally important, and even less taught in school.  Both need
+practice and a community, just like academics need to do their job.&lt;/p&gt;
+&lt;p&gt;My particular interest is scientific computing - broadly defined to
+include data, HPC, coding, and so on.  These lessons also apply to
+other research engineer type fields, and we can use the lessons there,
+too.&lt;/p&gt;
+&lt;p&gt;See also: &lt;a class="reference external" href="https://docs.google.com/presentation/d/1lF-2QtVa6obI_ceSYJ8wq0PhaiQVCf2Jmb_KUo6H-rQ/edit?slide=id"&gt;Architects vs engineers (in computing)&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="my-idea"&gt;
+&lt;h2&gt;My idea&lt;/h2&gt;
+&lt;p&gt;I think that &lt;a class="reference external" href="https://neic.no/"&gt;NeIC&lt;/a&gt; is a good model and about the
+right size.  There is enough critical mass, and distances and cultures
+are close.  NeIC has good collaboration for its projects, and the idea
+should go beyond the accepted projects.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="teaching-collaboration"&gt;
+&lt;h2&gt;Teaching collaboration&lt;/h2&gt;
+&lt;p&gt;CodeRefinery has a great teaching collaboration going.  I think this
+should continue and be enhanced.  Some of the benefits are:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;It is the level-1 RSE training.  Most of the RSEs I have hired have
+attended CodeRefinery and for some of them it inspired their career
+choice.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Teaching is a concrete activity that we can do together.
+&lt;strong&gt;CodeRefinery team-teaching provides high amounts of interaction
+between instructors, so that they can learn from each other, too.&lt;/strong&gt;
+Open materials suitable for reference later on are also a valuable output.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Team teaching (including helpers, notes Q&amp;amp;A, and local breakout
+rooms) for advanced topics provides a way to spread the knowledge
+and promote staff development.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="admonition-teaching-actions admonition"&gt;
+&lt;p class="admonition-title"&gt;Teaching actions&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Expanded in-person breakout rooms for CodeRefinery courses.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;This turns into more advanced (beyond CodeRefinery level) joint
+courses, which serve to save time teaching + share knowledge across
+countries.  Teaching (even with a limited audience) serves as a way
+to connect.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="conferences-and-meet-ups"&gt;
+&lt;h2&gt;Conferences and meet-ups&lt;/h2&gt;
+&lt;p&gt;I want to get back the magic of my first NeIC conference (2017), which
+I felt was very much focus on hands-on mechanics of computing.  Part of
+this is remembering the past more fondly than the present, but I think
+there was something there.&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;I want conferences and meet-ups that are not top-down (manager or
+funding focused) but bottom up (what are our actual problems?  What
+isn’t known?).  &lt;strong&gt;Also present things which are problems or
+in-progress, not nice-looking solutions.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;I want a special focus on usability and users, not a race for the
+biggest or coolest systems.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Basically, I want more things like the &lt;a class="reference external" href="https://aaltoscicomp.github.io/NoBSC/"&gt;Nordic Basic Scientific
+Computing&lt;/a&gt; meetup I helped
+organize.  I can do this by helping NeIC conferences, or I can
+continue NoBSC myself.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;The key points of NoBSC were: present problems and in-progress
+work, not just completed solutions.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="admonition-meet-up-actions admonition"&gt;
+&lt;p class="admonition-title"&gt;Meet-up actions&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;I will continue to organize NoBSC in 2027.  I plan for 2027 to still
+be focused on Finland and 2028 to focus on Nordic expansion, but if
+there is interest the expansion can already happen in 2028.  (In all
+cases others are always invited, just not with an explicit
+advertising focus)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;I would happy to drop that and instead focus on NeIC conferences and
+meetups to bring my ideas there, instead.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="joint-scicomp-support"&gt;
+&lt;h2&gt;Joint SciComp support&lt;/h2&gt;
+&lt;p&gt;It’s hard to build joint support structures, since it’s hard to do
+free work for other organizations.  It’s hard to fully transfer a
+support case to someone else.  However, it is possible to ask for and
+give advice freely.&lt;/p&gt;
+&lt;p&gt;The two points above (teaching and meetups) promote a network that
+lets us know who to refer to.  This is like the NeIC model, but
+broader, not just those employed in a NeIC project.&lt;/p&gt;
+&lt;div class="admonition-support-actions admonition"&gt;
+&lt;p class="admonition-title"&gt;Support actions&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;I would focus on the two points above.  It makes a network, and
+after there is a network where we can ask each other for help.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;As part of the teaching + meetups, I would have a focus on usability
+and user support.  This will help with internal support. (I have to
+do user support training when we hire new people, and would be happy
+to share this.)&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/vision-of-nordic-scientific-computing/"/>
+    <summary>I was asked what is my vision for Nordic collaboration in scientific
+computing support.  This is something I have been thinking about for
+years, so I thought I would write it so that everyone can see.  In
+short, there are close collaborations, but we need some down-to-earth
+events to bring it together at the hands-on user-support level.Research is important for society, and thus computing and research is
+important.  Often times, academics get all the attention, but us
+backend people (who I broadly call “research engineers”) are quite
+important too.  Research infrastructure support is important for
+research, but often doesn’t get that much attention.  It is valuable
+skill that needs practice, and isn’t taught in “school”.  User support
+is equally important, and even less taught in school.  Both need
+practice and a community, just like academics need to do their job.My particular interest is scientific computing - broadly defined to
+include data, HPC, coding, and so on.  These lessons also apply to
+other research engineer type fields, and we can use the lessons there,
+too.</summary>
+    <category term="opinion" label="opinion"/>
+    <published>2026-05-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/hopes-for-new-it-compliance/</id>
+    <title>Hopes for new IT compliance</title>
+    <updated>2026-05-11T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="hopes-for-new-it-compliance"&gt;
+
+&lt;p&gt;I recently saw that due to “organizational change”, our small-scale
+development IT compliance process is changing.  As usual for these
+matters at my organization, security by obscurity is the rule (even
+when it’s not security related), so I won’t go into the details.  But
+I do have thoughts, and writing lets me give suggestions.&lt;/p&gt;
+&lt;p&gt;Not all details are known yet, so this shouldn’t be seen on commentary
+of any decisions, but hope of what can come next in the best possible
+case.&lt;/p&gt;
+&lt;section id="what-is-compliance"&gt;
+&lt;h2&gt;What is compliance?&lt;/h2&gt;
+&lt;p&gt;Let’s not be overly-complicated here.  I don’t aim to go in-depth
+here, but there are various laws that you have to comply with when you
+do IT systems (let’s focus on personal data management here: privacy
+notices, legal use of the data, etc).  An organization needs to ensure
+that anything its employees make is legal, so they set up some process
+for that.&lt;/p&gt;
+&lt;p&gt;Ideally, the process is as minimal and simple as possible.  In some
+cases… it becomes much longer and harder than the original laws that
+were to be satisfied.  There become many more friction points and
+bottlenecks, which isn’t that great for agility, and in fact can
+paralyze the whole organization.  Clever organizations would make sure
+that the “compliance process” adjusts to the need of each thing that
+needs to be complied with.&lt;/p&gt;
+&lt;p&gt;It’s my general thought that ours doesn’t do this.  I don’t want to go
+into why: if you know, you know.  If you don’t know, maybe the
+following won’t be that interesting to you.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="what-happened"&gt;
+&lt;h2&gt;What happened&lt;/h2&gt;
+&lt;p&gt;Roughly, there seems like there will be less central review of
+compliance forms and people/units need to take more responsibility
+themselves.  This is likely only the case for small-scale development
+(as in research and services which do not have an impact on other
+services).  I don’t know for sure, but I presume large scale
+procurement and development is staying the same.&lt;/p&gt;
+&lt;p&gt;This will be unfortunate if there are still very specifically defined
+requirements how to be compliant (stricter than the law says) - the
+narrow definitions for a diverse organization are the very origin of
+the problems we have had.  But there is potential.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="what-i-hope-happens"&gt;
+&lt;h2&gt;What I hope happens&lt;/h2&gt;
+&lt;p&gt;Some of this can happen because of the upstream changes.  Some could
+have happened anyway, but hopefully we have a good excuse to work
+together to implement them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Delegation to units and adjustment to their local needs.&lt;/strong&gt;  There are
+very different needs from a unit which is mostly procuring outside
+services and one which is mostly developing research methods only on
+local infrastructure (before these were treated identically).  Unit
+heads will now hopefully be able to adjust processes to suit the
+actual needs, tempo, and risks of their work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Better separation of goals and procedures.&lt;/strong&gt;  Our legal teams will
+hopefully be able to specify what the necessary requirements to meet
+legislative requirements, rather than hide the requirements behind
+some process which is not transparent to anyone.  This will help us to
+satisfy the actual needs and be able to communicate about with each
+other better about how to do that.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Better interactions with legal services.&lt;/strong&gt;  Instead of interactions with
+legal services being focused on filling some forms (and much friction
+caused by the difference between procedures and reality), legal
+services will be available for more interesting questions.  I envision
+a future where we can proactively approach legal services with
+questions such as “Our goal is X, but we are uncertain how it
+interacts with the law, can you help us think through this?”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More local knowledge.&lt;/strong&gt;  Instead of all compliance knowledge being
+centralized in a few people, units will have to skill up.  This way be
+seen as a bad thing, but it’s better than not having skills and also
+not being able to do anything because it takes too long to get
+answers.  For basic things, the difficulties are not too much (and I
+would point out that for research purposes, all things are already
+documented and, in practice, delegated to the end researchers).  Legal
+staff will have time to help with advanced cases, and local staff will
+be better prepared to work with them.  Instead of a hub and spoke
+model where the only interaction is with a central team, we can talk
+with and learn from each other.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More sharing.&lt;/strong&gt;  I hope that, with more local responsibility, we will
+have more local sharing of our documents and practices.  Right now, it
+is too centralized, and there is very little sharing, so everyone is
+trying to figure out things themselves.  (It’s almost treated like a
+quiz, instead of collective challenge.)  This sharing requires some
+work from us, but will lead to great improvements in the long term.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More time where it is needed.&lt;/strong&gt;  For projects with interesting legal
+questions, such as third-party data transfers, I hope our legal
+services will have more time.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Better possibilities for security reviews.&lt;/strong&gt;  Right now, compliance is
+often called security, but actually security is a small aspect, one
+which can not be reached without going through many other steps which
+are not always relevant.  I hope that our security teams can produce
+better checklists (usable by our local teams independently) to be
+considered during development processes and will be there for real
+security advice for more projects than they were previously.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Standard operating procedures.&lt;/strong&gt;  As of now, standard operating
+procedures have not been allowed - everything needs separate review.
+With this delegation, there is much more possibility for streamlining
+the normal cases and focusing on the complex ones.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Don’t replicate research compliance.&lt;/strong&gt;  There is a whole other
+well-working process for managing personal data in research.  In the
+past, this has been disconnected from the one for IT systems (so
+researchers have to figure out how to do both), even though it has the
+same goal and most of the same steps.  I hope that research projects
+can use only that process.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More compliance.&lt;/strong&gt;  This may seem ironic, but as units determine their
+local procedures and checklists, they will be more inclined to use
+them.  Lower cost means higher uptake.  Less projects will fall
+through the cracks.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;More data sovereignty.&lt;/strong&gt;  Since we can do small-scale development
+faster, we will be less reliant on purchased services from large US
+tech companies.  We can adjust progresses to make this possible.&lt;/p&gt;
+&lt;p&gt;I don’t know if these will happen or not, but I hope we can work
+towards them.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/hopes-for-new-it-compliance/"/>
+    <summary>I recently saw that due to “organizational change”, our small-scale
+development IT compliance process is changing.  As usual for these
+matters at my organization, security by obscurity is the rule (even
+when it’s not security related), so I won’t go into the details.  But
+I do have thoughts, and writing lets me give suggestions.Not all details are known yet, so this shouldn’t be seen on commentary
+of any decisions, but hope of what can come next in the best possible
+case.Let’s not be overly-complicated here.  I don’t aim to go in-depth
+here, but there are various laws that you have to comply with when you
+do IT systems (let’s focus on personal data management here: privacy
+notices, legal use of the data, etc).  An organization needs to ensure
+that anything its employees make is legal, so they set up some process
+for that.</summary>
+    <category term="opinion" label="opinion"/>
+    <category term="rse" label="rse"/>
+    <category term="scicomp" label="scicomp"/>
+    <category term="work" label="work"/>
+    <published>2026-05-11T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/the-platform-compliance-pitfall/</id>
+    <title>The platform compliance pitfall</title>
+    <updated>2026-05-09T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="the-platform-compliance-pitfall"&gt;
+
+&lt;p&gt;Roads don’t have to accept responsibility of who drives on them.
+There are some standards for being safe, though.  Imagine how much all
+construction would get slowed down if it gets bogged down in
+administrative work looking in detail about who goes over the road?&lt;/p&gt;
+&lt;p&gt;Even if, like me, you don’t want the world overflowing with cars,
+hopefully you agree that the best way to do that isn’t to excessively
+increase the costs of roads.&lt;/p&gt;
+&lt;section id="the-point"&gt;
+&lt;h2&gt;The point&lt;/h2&gt;
+&lt;p&gt;In my work, we maintain various learning platforms.  This is what one
+of their privacy notices could look like:&lt;/p&gt;
+&lt;div class="admonition-privacy-notice-for-student-data admonition"&gt;
+&lt;p class="admonition-title"&gt;Privacy notice for student data&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Data contains: whatever you upload&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Data source: you, when you upload&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Data usage: as you choose to analyze it&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Data removal: when you delete it&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;To update or correct data: correct it yourself&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;p&gt;Or this, for the assignments submitted via the platform:&lt;/p&gt;
+&lt;div class="admonition-privacy-notice-for-student-data admonition"&gt;
+&lt;p class="admonition-title"&gt;Privacy notice for student data&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Data contains: whatever your teacher requests you submit (in
+accordance with privacy notice for teaching)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Data source: you (in accordance with privacy notice for teaching)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Data usage: as decided by your teacher (in accordance with privacy notice for teaching)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Data removal: when your teacher deletes it or requests we remove
+their course page (in accordance with privacy notice for teaching)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;To update or correct data: contact your teacher (in accordance with privacy notice for teaching)&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;p&gt;As you can see from this, the we and the platform itself isn’t
+deciding how the data is used.  Students can use in for their own
+work, in which case students decide themselves.  For the submitted
+assignments, teachers decide how date is used (hopefully in compliance
+with the privacy notice for studies!).&lt;/p&gt;
+&lt;p&gt;The problem comes when we are required (by others in the university
+compliance teams) to make a privacy notice just for this platform
+covering everything that happens on it.  In legal terms, we are forced
+to act like the controller of the data on the platform.  For the data
+submitted as assignments, this is somewhat reasonable, since there is
+only one legal entity involved.  For students, it makes no sense since
+legally, the closest model is that we are a data processor to the data
+the control themselves.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note: I expect someone to say “no, what you describe isn’t what is
+actually required.  Well, then please help us to avoid spending so
+much time in meetings related to the above.  The purpose of this post
+is to help us realize when this is happening and change our mindset,
+not to complain or claim I know the best.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Note that the metadata of the platform, such as the login details
+would be covered under its own privacy notice.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="the-effect"&gt;
+&lt;h2&gt;The effect&lt;/h2&gt;
+&lt;p&gt;What happens?  We spend huge amounts of time trying to align things
+that don’t make sense together.  You know how people say EU
+over-regulation reduces innovation?  I think this is an example of it.
+All the goals are good: transparency of how data is processed and
+stored.  But when you are pushing the limits of normality
+(“innovating”), the real world doesn’t line up with the expectation,
+and when you are in a risk-adverse society (because of huge penalties
+of doing things wrong), lawyers will slow down everything that isn’t
+normal-looking.&lt;/p&gt;
+&lt;p&gt;Instead of time doing productive work (our final goal or understanding
+the complexities of the situation), we spend time fighting ourselves..&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="what-to-do"&gt;
+&lt;h2&gt;What to do&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Disclaimer: I’m not a lawyer but have been involved in these things
+for a while. I know the problem exists, but you need someone else to
+tell you if the below is possible and how to do it.  Or hire someone
+who will make it possible.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Part of this is baked into the system and there is not much to do.&lt;/p&gt;
+&lt;p&gt;But our organizations need to spend more time trying to interpret
+things usefully, not make our documents look as normal and boring as
+possible.  This actually takes skill, which I would think would be
+more interesting than debating documents the way is done now.&lt;/p&gt;
+&lt;p&gt;We should accept that some things are platforms and the privacy
+notices can be delegated to another part of our organizations.  And
+better acknowledgment that sometimes we are a data processor but not
+controller (and the controller may be a private individual or a
+different part of the organization).&lt;/p&gt;
+&lt;p&gt;This will both be more transparent for our users (which is the actual
+intention after all), easier for us to document (long term, once we
+understand how to do it), and more interesting for our legal services
+who are supervising things.  I’m not saying it will be easy, or even
+possible, but it will be useful.&lt;/p&gt;
+&lt;p&gt;While I haven’t been that involved in these “platform compliance
+problems”, I’ve seen this and think we should give more thought to the
+platform effects in the future.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/the-platform-compliance-pitfall/"/>
+    <summary>Roads don’t have to accept responsibility of who drives on them.
+There are some standards for being safe, though.  Imagine how much all
+construction would get slowed down if it gets bogged down in
+administrative work looking in detail about who goes over the road?Even if, like me, you don’t want the world overflowing with cars,
+hopefully you agree that the best way to do that isn’t to excessively
+increase the costs of roads.In my work, we maintain various learning platforms.  This is what one
+of their privacy notices could look like:</summary>
+    <category term="opinion" label="opinion"/>
+    <published>2026-05-09T00:00:00+00:00</published>
+  </entry>
+</feed>

@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://rkd.zgib.net/</id>
+  <title>Blog - Posts tagged linux</title>
+  <updated>2026-12-31T21:51:30.329816+00:00</updated>
+  <link href="https://rkd.zgib.net/"/>
+  <link href="https://rkd.zgib.net/blog/tag/linux/atom.xml" rel="self"/>
+  <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/debian-with-unionfs-root/</id>
+    <title>Debian with unionfs root</title>
+    <updated>2026-07-13T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="debian-with-unionfs-root"&gt;
+
+&lt;p&gt;I wanted to make a virtual machine that has a root that is immutable -
+when booted, it would have a tmpfs for all files, and then when
+reboots, everything goes back to normal.  I set this up before the
+&lt;a class="reference internal" href="../../2026/debian-read-only-root/"&gt;&lt;span class="doc"&gt;read-only root filesystem&lt;/span&gt;&lt;/a&gt;,
+but the use case is slightly different here.  I want a way to test
+things on the internet, without going through my home network, more
+lightweight than making/snapshotting and deleting a VM every time.  It
+might also be useful when you want a system that is mostly normal but
+home directories are in memory.&lt;/p&gt;
+&lt;p&gt;This post is mostly internal notes but may be helpful to others.&lt;/p&gt;
+&lt;section id="the-idea"&gt;
+&lt;h2&gt;The idea&lt;/h2&gt;
+&lt;p&gt;I make a VM and give it an overlayfs for &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/home&lt;/span&gt;&lt;/code&gt;.  This has the base
+(the real &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/home&lt;/span&gt;&lt;/code&gt; and the upper directory &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/tmp/home&lt;/span&gt;&lt;/code&gt; where any
+modifications are stored.  &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/tmp&lt;/span&gt;&lt;/code&gt; is an automatic tmpfs, and then
+there is no permanent changes made to one’s home directory.&lt;/p&gt;
+&lt;p&gt;First, install the VM and I have found it is good to &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;touch&lt;/span&gt;
+&lt;span class="pre"&gt;~/.Xauthority&lt;/span&gt;&lt;/code&gt; before doing the overlay, so that &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;ssh&lt;/span&gt; &lt;span class="pre"&gt;-X&lt;/span&gt;&lt;/code&gt; works.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="filesystem-mounts"&gt;
+&lt;h2&gt;Filesystem mounts&lt;/h2&gt;
+&lt;p&gt;This is implemented via an overlayfs.&lt;/p&gt;
+&lt;p&gt;On the Debian version I have, &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/tmp&lt;/span&gt;&lt;/code&gt; is already a &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;tmpfs&lt;/span&gt;&lt;/code&gt;.  If
+not, you should set up that first.&lt;/p&gt;
+&lt;p&gt;I add the following into &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/fstab&lt;/span&gt;&lt;/code&gt;.  It seems to automatically
+make the directories within /tmp, which of course are never saved
+since it is a tmpfs.:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;homeoverlay&lt;/span&gt;   &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;home&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;          &lt;span class="n"&gt;overlay&lt;/span&gt;  &lt;span class="n"&gt;auto&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;nofail&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;unbindable&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;lowerdir&lt;/span&gt;&lt;span class="o"&gt;=/&lt;/span&gt;&lt;span class="n"&gt;home&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;upperdir&lt;/span&gt;&lt;span class="o"&gt;=/&lt;/span&gt;&lt;span class="n"&gt;tmp&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;home&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;workdir&lt;/span&gt;&lt;span class="o"&gt;=/&lt;/span&gt;&lt;span class="n"&gt;tmp&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;home&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;work&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;The following line makes a bind-mount of root which I hoped to use to
+access the underlay of &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/home&lt;/span&gt;&lt;/code&gt; without having to reboot, but this
+line did &lt;em&gt;not&lt;/em&gt; work that way (the binds were passed through, even
+though it is &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;bind&lt;/span&gt;&lt;/code&gt; and not &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;rbind&lt;/span&gt;&lt;/code&gt; which should be recursive).
+Any other bind-mounts I tried to do did not work as expected:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;             &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;mnt&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;root&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;bind&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt; &lt;span class="n"&gt;none&lt;/span&gt;     &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;bind&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;To bind-mount (via qemu or whatever it was) from outside, I have this
+fstab line:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;new&lt;/span&gt;          &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;new&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;           &lt;span class="n"&gt;virtiofs&lt;/span&gt; &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;auto&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="network-bridge-to-vpn"&gt;
+&lt;h2&gt;Network bridge to VPN&lt;/h2&gt;
+&lt;p&gt;The network is bridged to a separate vlan to further isolate it (this
+vlan is managed by my home router outside the host, so there is no way
+this system could possibly send traffic without the vpn).  In
+virt-manager, I set it to a bridge device I have configured on the
+host to be bridged to the VPN.  I’m recording this here since it’s
+relevant.&lt;/p&gt;
+&lt;p&gt;First, you need to make a bridge device.  I add the following to
+&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/network/interfaces&lt;/span&gt;&lt;/code&gt;.  I don’t make this automatically
+activate, since on the host I don’t want long-term effects unless I do
+something.  The VM fails to start if it isn’t activated:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;iface&lt;/span&gt; &lt;span class="n"&gt;br&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;vpn2&lt;/span&gt; &lt;span class="n"&gt;inet&lt;/span&gt; &lt;span class="n"&gt;dhcp&lt;/span&gt;
+  &lt;span class="n"&gt;bridge_ports&lt;/span&gt; &lt;span class="n"&gt;enp4s0&lt;/span&gt;&lt;span class="mf"&gt;.22&lt;/span&gt;
+  &lt;span class="n"&gt;metric&lt;/span&gt; &lt;span class="mi"&gt;300&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Activate the bridge with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;ifup&lt;/span&gt; &lt;span class="pre"&gt;br-vpn22&lt;/span&gt;&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Modern Linux send bridge traffic through netfiter (iptables).  You can
+either allow it in the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;FORWARD&lt;/span&gt;&lt;/code&gt; chain if it’s not set by default,
+or for my case it was easiest to make it not use netfilter:&lt;/p&gt;
+&lt;div class="highlight-console notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="gp"&gt;# &lt;/span&gt;&lt;span class="nb"&gt;echo&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;"0"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;|&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;sudo&lt;span class="w"&gt; &lt;/span&gt;tee&lt;span class="w"&gt; &lt;/span&gt;/proc/sys/net/bridge/bridge-nf-call-iptables
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;If you don’t do the above, remember to &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;sysctl&lt;/span&gt; &lt;span class="pre"&gt;net.ipv4.ip_forward=1&lt;/span&gt;&lt;/code&gt;.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/debian-with-unionfs-root/"/>
+    <summary>I wanted to make a virtual machine that has a root that is immutable -
+when booted, it would have a tmpfs for all files, and then when
+reboots, everything goes back to normal.  I set this up before the
+read-only root filesystem,
+but the use case is slightly different here.  I want a way to test
+things on the internet, without going through my home network, more
+lightweight than making/snapshotting and deleting a VM every time.  It
+might also be useful when you want a system that is mostly normal but
+home directories are in memory.This post is mostly internal notes but may be helpful to others.I make a VM and give it an overlayfs for /home.  This has the base
+(the real /home and the upper directory /tmp/home where any
+modifications are stored.  /tmp is an automatic tmpfs, and then
+there is no permanent changes made to one’s home directory.</summary>
+    <category term="linux" label="linux"/>
+    <published>2026-07-13T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rkd.zgib.net/blog/2026/debian-read-only-root/</id>
+    <title>Notes on Debian with a read-only root</title>
+    <updated>2026-04-12T00:00:00+00:00</updated>
+    <author>
+      <name>Richard Darst</name>
+    </author>
+    <content type="html">&lt;section id="notes-on-debian-with-a-read-only-root"&gt;
+
+&lt;p&gt;I run several Raspberry Pis for home servers.  They currently use SD
+cards for their root filesystems (the actual data is stored either on
+USB disks on NVMe disks), and I wanted a way to preserve the life of
+the SD cards.  Can I make them more like an appliance, that just works
+and only rarely gets updates, rather than a normal server that’s
+always writing to disk.&lt;/p&gt;
+&lt;p&gt;This was tested with Debian 13.4 but probably works even for much
+older.&lt;/p&gt;
+&lt;section id="the-basics"&gt;
+&lt;h2&gt;The basics&lt;/h2&gt;
+&lt;p&gt;Basically, add &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;ro&lt;/span&gt;&lt;/code&gt; to the mount options for &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/&lt;/span&gt;&lt;/code&gt; in &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/fstab&lt;/span&gt;&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;PARTUUID&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;7&lt;/span&gt;&lt;span class="n"&gt;ad6db44&lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="mi"&gt;02&lt;/span&gt;  &lt;span class="o"&gt;/&lt;/span&gt;   &lt;span class="n"&gt;ext4&lt;/span&gt;    &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;discard&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;noatime&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;ro&lt;/span&gt;    &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;1&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;This worked enough for the computer to boot and me to ssh to it, and
+my feeling is it’s hard to get locked out enough that you can’t ssh to it.&lt;/p&gt;
+&lt;p&gt;When you need to go to read-write mode, you can &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;mount&lt;/span&gt; &lt;span class="pre"&gt;-o&lt;/span&gt; &lt;span class="pre"&gt;remount,rw&lt;/span&gt;
+&lt;span class="pre"&gt;/&lt;/span&gt;&lt;/code&gt;, do what you need (package upgrades, etc.), and then reboot (or
+you can try to remount to ro, but it might not work if some files are
+open rw).&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="stuff-that-automatically-works"&gt;
+&lt;h2&gt;Stuff that automatically works&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;The following are automatically mounted as tmpfs by default (among
+other things)
+* &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/tmp&lt;/span&gt;&lt;/code&gt;
+* &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/run&lt;/span&gt;&lt;/code&gt;
+* &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/run/lock&lt;/span&gt;&lt;/code&gt;
+* &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/var/run&lt;/span&gt;&lt;/code&gt;
+* &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/dev/shm&lt;/span&gt;&lt;/code&gt;
+* &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/run/user/0&lt;/span&gt;&lt;/code&gt; (per-user tmp)&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;What is also already set up on a Debian system:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;div&gt;&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/mtab&lt;/span&gt;&lt;/code&gt; (a symlink to &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/proc/self/mounts&lt;/span&gt;&lt;/code&gt;)&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;&lt;/blockquote&gt;
+&lt;p&gt;Systemd / journalctl seem to track recent logs in memory, so it just
+works as expected (you get logs from the last boot, plus logs that
+were written to disk before the logs dir weth read-only).&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="things-to-do"&gt;
+&lt;h2&gt;Things to do&lt;/h2&gt;
+&lt;p&gt;Install &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;resolvconf&lt;/span&gt;&lt;/code&gt; and it will move &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/resolv.conf&lt;/span&gt;&lt;/code&gt; to
+&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/run/resolvconf/resolv.conf&lt;/span&gt;&lt;/code&gt;.  For certain network tools you need
+to configure them, but it seems that for all the default stuff, it
+just works.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="samba"&gt;
+&lt;h2&gt;Samba&lt;/h2&gt;
+&lt;p&gt;A samba server will fail if it can’t open certain directories
+read-write.  For some, you can mount a tmpfs there via
+&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/fstab&lt;/span&gt;&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;tmpfs&lt;/span&gt;    &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;var&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;log&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;samba&lt;/span&gt;         &lt;span class="n"&gt;tmpfs&lt;/span&gt;   &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;10&lt;/span&gt;&lt;span class="n"&gt;M&lt;/span&gt;   &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;2&lt;/span&gt;
+&lt;span class="n"&gt;tmpfs&lt;/span&gt;    &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;var&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;cache&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;samba&lt;/span&gt;       &lt;span class="n"&gt;tmpfs&lt;/span&gt;   &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;10&lt;/span&gt;&lt;span class="n"&gt;M&lt;/span&gt;   &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;2&lt;/span&gt;
+&lt;span class="n"&gt;tmpfs&lt;/span&gt;    &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;var&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;lib&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;samba&lt;/span&gt;         &lt;span class="n"&gt;tmpfs&lt;/span&gt;   &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;10&lt;/span&gt;&lt;span class="n"&gt;M&lt;/span&gt;   &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;2&lt;/span&gt;
+&lt;span class="n"&gt;tmpfs&lt;/span&gt;    &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;var&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;lib&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;samba&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;private&lt;/span&gt; &lt;span class="n"&gt;tmpfs&lt;/span&gt;   &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;10&lt;/span&gt;&lt;span class="n"&gt;M&lt;/span&gt;   &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;3&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;I don’t know if mounting /var/lib/samba will cause problems long-term,
+but in my case, where there is no client state needed, it seems to
+work.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="nginx"&gt;
+&lt;h2&gt;Nginx&lt;/h2&gt;
+&lt;p&gt;We need to make it able to open logs.  In &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/fstab&lt;/span&gt;&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;tmpfs&lt;/span&gt;    &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;var&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;log&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;nginx&lt;/span&gt;          &lt;span class="n"&gt;tmpfs&lt;/span&gt;   &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;50&lt;/span&gt;&lt;span class="n"&gt;M&lt;/span&gt;   &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;2&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;This would need checking to see if we run out of space for the logs,
+but hopefully logrotate works frequently enough.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="docker"&gt;
+&lt;h2&gt;Docker&lt;/h2&gt;
+&lt;p&gt;I have already moved &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/var/lib/docker/&lt;/span&gt;&lt;/code&gt; away from the SD card to a
+NVMe disk on the system.  Docker didn’t need anything else, but
+containerd needed something mounted to be able to start.  In
+&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;/etc/fstab&lt;/span&gt;&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight-default notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;tmpfs&lt;/span&gt;    &lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;var&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;lib&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="n"&gt;containerd&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;    &lt;span class="n"&gt;tmpfs&lt;/span&gt;   &lt;span class="n"&gt;defaults&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="mi"&gt;50&lt;/span&gt;&lt;span class="n"&gt;M&lt;/span&gt;   &lt;span class="mi"&gt;0&lt;/span&gt; &lt;span class="mi"&gt;2&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://rkd.zgib.net/blog/2026/debian-read-only-root/"/>
+    <summary>I run several Raspberry Pis for home servers.  They currently use SD
+cards for their root filesystems (the actual data is stored either on
+USB disks on NVMe disks), and I wanted a way to preserve the life of
+the SD cards.  Can I make them more like an appliance, that just works
+and only rarely gets updates, rather than a normal server that’s
+always writing to disk.This was tested with Debian 13.4 but probably works even for much
+older.Basically, add ro to the mount options for / in /etc/fstab:</summary>
+    <category term="linux" label="linux"/>
+    <published>2026-04-12T00:00:00+00:00</published>
+  </entry>
+</feed>
