@@ -137,12 +137,14 @@ management.  Our skills need to compensate for this.**
 ## Detailed commentary
 
 Below, I have detailed commentary on every chapter in my typical
-format.  First, I describe what the chapter says in normal text (so I
-am mostly rephrasing the ideas from the book, not giving my own
+format {inote}`this time, I kept notes as I was reading, and I edited
+those to save time.  So this review may be longer and less focused
+than others.`.  First, I describe what the chapter says in normal text
+(so I am mostly rephrasing the ideas from the book, not giving my own
 ideas), and then the following paragraphs in **bold** tell how I think
 it applies to me and my audience (mostly Research [Software] Engineers
-working in universities), or very important points from the book.
-You can start with reading only the bolded parts.
+working in universities), or very important points from the book.  You
+can start with reading only the bolded parts.
 
 
 ## (1) A brief history of project management (and why you should care)
